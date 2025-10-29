@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poetry Workshops</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f5f7f8;
+      color: #333;
+      margin: 40px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin: 10px 0 20px 20px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th {
+      background-color: #7faad9;
+      color: white;
+      padding: 8px;
+      text-align: left;
+    }
+
+    td {
+      background-color: #ffffff;
+      padding: 8px;
+      border: 1px solid #ddd;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #f2f6fa;
+    }
+
+    form {
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 250px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select {
+      width: 100%;
+      padding: 5px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+    }
+
+    input[type="radio"] {
+      margin-right: 5px;
+    }
+
+    .form-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
